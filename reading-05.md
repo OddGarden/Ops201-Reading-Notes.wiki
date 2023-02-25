@@ -31,6 +31,22 @@ SMB Protocol stands for Server Message Block Protocol. This is how the client an
 > Designed for BSD OS (Berkley Software Distribution) which is an open source unix-like OS
 >
 > Netsmb is used as a kernel SMB communicator. Referenced: [Netsmb Manual Pages](https://man.netbsd.org/NetBSD-8.0/netsmb.4)
+>
+> ### SMB 2.0, 2.1, 3.0, 3.02, 3.11
+> All versions released by Microsoft between 2006 and 2015.
+> 
+> all versions support providing perfomance improvement, scalability, security, resilience, backup, availability and management. 
+> 
+> ### Tuxera SMB (2009)
+> Proprietary SMB implementation created to provide flexibility to run in either kernel or user-space.
+>
+> ### Likewise (2009)
+> provides a multiprotocol (routing traffic based on the shortest path, rather than network address), identity aware platform for network access to files in OEM (Original Equipment Manufacturer) storage products built on Linux/Unix based platforms
+>
+> ###MoSMB (2012)
+> A proprietary SMB implementation for Linux/Unix to support SMB 2.x and SMB 3.x.
+
+
 
 
 

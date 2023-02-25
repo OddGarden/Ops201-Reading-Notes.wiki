@@ -43,9 +43,29 @@ SMB Protocol stands for Server Message Block Protocol. This is how the client an
 > ### Likewise (2009)
 > provides a multiprotocol (routing traffic based on the shortest path, rather than network address), identity aware platform for network access to files in OEM (Original Equipment Manufacturer) storage products built on Linux/Unix based platforms
 >
-> ###MoSMB (2012)
+> ### MoSMB (2012)
 > A proprietary SMB implementation for Linux/Unix to support SMB 2.x and SMB 3.x.
 
+> ## What are Ports 139 and 445?
+> In order to for computers to communicate, there needs to be an open port. SMB ports are typically 139 & 445.
+>
+> Port 139 is used for communication that requires NetBios to act as a transport. Think printers and serial ports. 
+>
+> Port 445 ont he other had communicates over the internet. This allows use of IP addresses to use SMB-like file sharing.
+>
+> ## Are Open Ports Dangerous?
+> There is always a posibility of issues with anything connected to the internet. To check is a port is open, use the netstat command
+>
+> An open port is neccary to communicate; however, it becomes a security risk when the service listening to the port is misconfigured, unpatched, vulnerable to exploits, or has poor network security rules.
+
+> ## How to Keep Ports 139 and 445 Secure
+> * Avoid Exposing SMB Ports. Always remember ports 135-139 and 445 have never been safe so don't expose them publicly.
+> * Patch Everything. 
+> * No Single Point of Failure. Always have a secondary backup for everything.
+> * Use a Firewall or Endpoint Protection. Most sokutions will include a blacklist of known attacked IP addresses and their most used ports.
+> * Use a Virtual Private Network (VPN). VPNS encypt and protect network traffic
+> * Implement Virtual Local Area Networks (VLANs). It's always a good idea to isolate internal network traffic.
+> * Use MAC Address Filtering. This can prevent unknown systems form accessing your network.
 
 
 
@@ -54,3 +74,4 @@ SMB Protocol stands for Server Message Block Protocol. This is how the client an
 > * What is DOS INT 21h?
 > * What is NetBIOS?
 > * What is a LAN Manager
+> * Learn to used the netstat command to check is a port is open

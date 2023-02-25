@@ -1,0 +1,1 @@
+# [UpGuard: What is an SMB Port + Ports 445 and 139 Explained](https://www.upguard.com/blog/smb-port)

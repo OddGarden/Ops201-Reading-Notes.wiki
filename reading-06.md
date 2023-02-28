@@ -1,1 +1,0 @@
-# [Windows Defender Security Center](https://www.thewindowsclub.com/windows-defender-security-center)

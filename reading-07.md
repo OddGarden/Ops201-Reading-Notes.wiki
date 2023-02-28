@@ -10,3 +10,6 @@
 > * Family options: Provides a central location to manage family activities. Also provides ability to configure options such as parental 
 > control or online habits.
 > * Settings: Provides ability to toggle through various configurable settings.
+
+
+# [Article - How to use Windows Event Viewer](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)

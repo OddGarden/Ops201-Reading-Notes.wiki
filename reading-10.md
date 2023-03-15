@@ -10,7 +10,12 @@ _The 3 most powerful categories of Veeam:_
 > * VeeamZIP is very efficient. Has a fast processing engine and optimizations. 
 
 ## Powerful and flexible restores: 
-> *supports various recovery scenarios like recover an entire VM, recover guestOS or recover individual applications.
+> * Supports various recovery scenarios like recover an entire VM, recover guestOS or recover individual applications.
+> * Can restore file directly from deduplicated and compressed backups without extracting the VM from the backup
+> * Can restore an entire VM to the same location or elsewhere
+> * Can restore a VM disk and connect it to the original or recovered VM
+> * Can restrore guest files from backups without extracting the VM from the backup
+
 ## Quick Migration (VMware): 
 > * move a VM between hosts or datastores with minimal downtime
 

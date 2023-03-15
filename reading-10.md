@@ -18,6 +18,7 @@ _The 3 most powerful categories of Veeam:_
 
 ## Quick Migration (VMware): 
 > * move a VM between hosts or datastores with minimal downtime
+> * Works well in environments with slow or latency connection issues
 
 
 # [Veeam Agent for Microsoft Windows Free User Guide](https://www.veeam.com/documentation-guides-datasheets.html?productId=42&version=product:42/162)

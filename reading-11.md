@@ -64,3 +64,11 @@
 > * Burn DBAN to a disc or USB device. Follow the steps here to get this part completed correctly: [How to Burn an ISO File to a USB Drive](https://www.lifewire.com/how-to-burn-an-iso-file-to-a-usb-drive-2619270)
 > * Restart and boot into the DBAN disc or USB device. Insert the disc or plug in the USB device that you burned DBAN to in the previous step, and then restart your computer.
 > * Choose an option from the DBAN main menu. DBAN is designed to be used with your keyboard only... your mouse is useless in this program. Need regular letter keys and the Enter key and the function (F#) keys
+> 
+> DBAN Menu Options: 
+> * F2 & F4 are informational only. Read these if you have a [RAID system](https://www.lifewire.com/what-is-raid-10-2260274) 
+> * F3 is the quick erase method for every hard drive plugged in
+> * To have the flexibility to choose the hard drives you want to erase, how many times you want the files to be overwritten, and more specific options, press the ENTER key at this screen to open interactive mode.
+> * While in interactive mode, pressing the J and K keys will move you up and down a list, and the Enter key will select an option from a menu. As you change each option, the top left of the screen will reflect those changes. The middle of the screen is how you choose which hard drives you want to erase.
+> * Wait for DBAN to erase the hard drive(s). There is no going back
+> * Verify DBAN has successfully erased the hard drive(s).

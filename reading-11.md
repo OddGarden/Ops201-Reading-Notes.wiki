@@ -1,6 +1,7 @@
 # [SolarwindsMSP: SSD Data Recovery Best Practices](https://www.solarwindsmsp.com/blog/ssd-data-recovery-best-practices)
 
 ## Warning signs of SDD failure
+>
 > Bad blocks: 
 > * Data storage/retrievea is impeded due to memory corruption or physical damage. 
 > * Saving, reading and/or moving files may result in failure
@@ -9,7 +10,7 @@
 > * General performance steadily descrease esp while handling large files
 > * Recommend run software to search for physical defects
 >
-> File syste repair:
+> File system repair:
 > * If the physical defect software shoes not damage, this could indicate an issue with the connector port. 
 > * Recommend using OS specific software to repair the system
 >
@@ -17,3 +18,38 @@
 > * Computer crashes on boot but seems to work normally after several reboots. 
 > * Recommend run software to assess the performance/health of SSD
 > * Recomment reinstalling OS after clearing data on the partition set
+> 
+> Read-only mode:
+> * SSD stops functioning except in read-only mode. This indicates the drive is most likely corrupted.
+> 
+## How to  fix a failed SSD
+> 
+> Formating the drive and redownloading the operating system
+>
+> Power cycling the SSD:
+> * Unplug the SATA data cable but leave the power cable in
+> * Leave the power on for 30 mins then turn it off for 30 seconds
+> * Turn the power back on and reconnect the data cable
+> 
+> Idling in the boot menu:
+> 
+> * Unplug the SATA data cable but leave the power cable in
+> * Leave the power on for 30 mins, leave the computer on idle in the boot menu
+> * Turn off the computer for 30 seconds
+> * Turn the power back on and reconnect the data cable
+> 
+> Updating the SSD firmware:
+> 
+> * Run a firmware update tool to check whether the SSD has the latest version
+> * If there is an update, install it and wait to see if funtionality is restored
+> * Note: if firmware if too damaged, odds are it cannot be reveresed and data may be lost forever
+>
+> Updating drivers:
+>
+## SSD Protection best practices
+> 
+> * Have a program designed to monitor SSD health by tracking operating temperature and performance metrics
+> * Inverst in new SSD strategically. Many SSDs come equipped with SMART (Self-Monitoring Analysis and Reporting Technology) that warns users > of potential failure and prompts them to take preventative measures
+> * Backup regularly and routinely even if your SSD was purchased recently and appears to be in good health.
+
+

@@ -49,7 +49,7 @@
 ## SSD Protection best practices
 > 
 > * Have a program designed to monitor SSD health by tracking operating temperature and performance metrics
-> * Inverst in new SSD strategically. Many SSDs come equipped with SMART (Self-Monitoring Analysis and Reporting Technology) that warns users > of potential failure and prompts them to take preventative measures
+> * Inverst in new SSD strategically. Many SSDs come equipped with SMART (Self-Monitoring Analysis and Reporting Technology) that warns users of potential failure and prompts them to take preventative measures
 > * Backup regularly and routinely even if your SSD was purchased recently and appears to be in good health.
 
 

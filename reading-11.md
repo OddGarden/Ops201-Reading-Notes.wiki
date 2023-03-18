@@ -57,6 +57,7 @@
 > What to know:
 > * Darik's Boot And Nuke (DBAN) is an entirely free data destruction program used to completely erase all the files on a hard drive.
 > * DBAN has to run while the operating system isn't in use so you'll need to burn the program to a disc (CD, DVD, USB) and run it from there.
+> 
 > Steps:
 > * Download the DBAN program. The goal is to get the [ISO file](https://www.lifewire.com/iso-file-2625923) downloaded and then burned to a bootable device like a CD or flash drive.
 > * Save the DBAN ISO file to your computer. Make sure to remember where you saved the file. 

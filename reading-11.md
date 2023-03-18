@@ -53,3 +53,13 @@
 > * Backup regularly and routinely even if your SSD was purchased recently and appears to be in good health.
 
 
+# [How to Erase a Hard Drive Using DBAN](https://www.lifewire.com/how-to-erase-a-hard-drive-using-dban-2619148)
+> What to know:
+> * Darik's Boot And Nuke (DBAN) is an entirely free data destruction program used to completely erase all the files on a hard drive.
+> * DBAN has to run while the operating system isn't in use so you'll need to burn the program to a disc (CD, DVD, USB) and run it from there.
+> Steps:
+> * Download the DBAN program. The goal is to get the [ISO file](https://www.lifewire.com/iso-file-2625923) downloaded and then burned to a bootable device like a CD or flash drive.
+> * Save the DBAN ISO file to your computer. Make sure to remember where you saved the file. 
+> * Burn DBAN to a disc or USB device. Follow the steps here to get this part completed correctly: [How to Burn an ISO File to a USB Drive](https://www.lifewire.com/how-to-burn-an-iso-file-to-a-usb-drive-2619270)
+> * Restart and boot into the DBAN disc or USB device. Insert the disc or plug in the USB device that you burned DBAN to in the previous step, and then restart your computer.
+> * Choose an option from the DBAN main menu. DBAN is designed to be used with your keyboard only... your mouse is useless in this program. Need regular letter keys and the Enter key and the function (F#) keys
